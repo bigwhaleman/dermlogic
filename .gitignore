@@ -1,0 +1,9 @@
+.env
+.env.*
+.oc-site-state.json
+.oc-site-dev/
+node_modules/
+*.sqlite
+*.db
+.DS_Store
+__pycache__/

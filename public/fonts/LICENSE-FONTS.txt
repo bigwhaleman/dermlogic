@@ -1,0 +1,21 @@
+Local Subset Webfont License Notice (SIL Open Font License 1.1)
+=================================================================
+
+Subset Font Family Name (Non-Reserved): OCDisplaySansSC
+Derived From Upstream Font: Noto Sans CJK SC (Source Han Sans SC)
+Original Copyright Holder(s): Adobe Systems Incorporated / Google LLC
+License: SIL Open Font License, Version 1.1 (https://scripts.sil.org/OFL)
+
+Generated Subset Files:
+  - oc-sans-sc-400.woff2 (weight 400, 477.0 KB)
+  - oc-sans-sc-700.woff2 (weight 700, 490.0 KB)
+
+Compliance Notes:
+1. This webfont subset is a Modified Version created by subsetting characters
+   actually used by this site and renaming internal font name tables to the
+   non-reserved family name "OCDisplaySansSC" in accordance with SIL OFL 1.1
+   Section 3 (No Reserved Font Names are used in the modified font software).
+2. Original copyright and SIL OFL 1.1 license notices are preserved.
+3. The Font Software is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR
+   CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font
+   License 1.1 at https://scripts.sil.org/OFL for full terms and conditions.

@@ -1,0 +1,63 @@
+{
+  "ok": true,
+  "count": 5,
+  "total_out_kb": 280.4,
+  "over_budget": [],
+  "items": [
+    {
+      "filename": "hero-glazed.webp",
+      "output": "dermlogic/public/images/hero-glazed.webp",
+      "role": "hero",
+      "dimensions": [1600, 1067],
+      "out_kb": 46.0,
+      "budget_kb": 250,
+      "quality": 84,
+      "within_budget": true,
+      "license": "CC BY 2.0 (Wikimedia Commons · Shixart1985)"
+    },
+    {
+      "filename": "card-barrier.webp",
+      "output": "dermlogic/public/images/card-barrier.webp",
+      "role": "card",
+      "dimensions": [1000, 635],
+      "out_kb": 18.6,
+      "budget_kb": 120,
+      "quality": 84,
+      "within_budget": true,
+      "license": "CC0 (Wikimedia Commons)"
+    },
+    {
+      "filename": "card-serum.webp",
+      "output": "dermlogic/public/images/card-serum.webp",
+      "role": "card",
+      "dimensions": [1000, 667],
+      "out_kb": 38.9,
+      "budget_kb": 120,
+      "quality": 84,
+      "within_budget": true,
+      "license": "CC BY 2.0 (Wikimedia Commons · formulatehealth)"
+    },
+    {
+      "filename": "card-treehole.webp",
+      "output": "dermlogic/public/images/card-treehole.webp",
+      "role": "card",
+      "dimensions": [1000, 668],
+      "out_kb": 69.3,
+      "budget_kb": 120,
+      "quality": 84,
+      "within_budget": true,
+      "license": "CC BY 2.0 (Wikimedia Commons · Shixart1985)"
+    },
+    {
+      "filename": "card-uv.webp",
+      "output": "dermlogic/public/images/card-uv.webp",
+      "role": "card",
+      "dimensions": [1000, 667],
+      "out_kb": 107.6,
+      "budget_kb": 120,
+      "quality": 84,
+      "within_budget": true,
+      "license": "Public Domain / CC0 (Wikimedia Commons)"
+    }
+  ]
+}
